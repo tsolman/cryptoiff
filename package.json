@@ -1,0 +1,57 @@
+{
+  "name": "crypto-iff-core",
+  "version": "0.1.0",
+  "description": "Cryptographic challenge-response (IFF) protocol for drone fleet authentication using Ed25519, SHA-256 hash chains, and HKDF",
+  "license": "MIT",
+  "author": "Konstantinos Tsolakidis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tsolman/cryptoiff.git"
+  },
+  "homepage": "https://github.com/tsolman/cryptoiff#readme",
+  "bugs": {
+    "url": "https://github.com/tsolman/cryptoiff/issues"
+  },
+  "keywords": [
+    "iff",
+    "cryptography",
+    "ed25519",
+    "hash-chain",
+    "challenge-response",
+    "drone",
+    "authentication",
+    "hkdf",
+    "friend-or-foe"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.7.1",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
